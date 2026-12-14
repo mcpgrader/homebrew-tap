@@ -5,23 +5,23 @@ class Mcpgrader < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.11/mcpgrader-aarch64-apple-darwin.tar.gz"
-      sha256 "5e0be0c76850496b73757149f2076184d1cc1bf2f3f70883b88ea9cba46910e9"
+      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.12/mcpgrader-aarch64-apple-darwin.tar.gz"
+      sha256 "6c2d6b0a46fe0940271db4d5afe44317a0750497e9d8da4ec6b15fbf079bc689"
     end
     on_intel do
-      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.11/mcpgrader-x86_64-apple-darwin.tar.gz"
-      sha256 "2e628ebb7f85db28accc72bf435dc04d139fd03ae97195050a599561d7d75498"
+      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.12/mcpgrader-x86_64-apple-darwin.tar.gz"
+      sha256 "f4aaf82c6757c63aaed8fd673c04694bdf20f68826a3b51ab4739962714b1ebf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.11/mcpgrader-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f0025931b8c32f763ced53d5ac85f3e430dd558b812af20d889dede776813a0"
+      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.12/mcpgrader-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ee2d92e611866f36981366fe98deae2fd7dea9aba587e0b3c0a4a003a3bd14f5"
     end
     on_intel do
-      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.11/mcpgrader-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "753c3183d49bbf1c7150a88df91d165362825850c0104f105ba2db665b8a207b"
+      url "https://github.com/mcpgrader/mcpgrader/releases/download/v0.4.12/mcpgrader-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8e7a11119d3b106743029122b8d2c0d10e70d61c33cb0d7f8245170a771185e9"
     end
   end
 
